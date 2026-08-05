@@ -1,0 +1,53 @@
+{
+    "name": "apimatic-sdks/goeapi",
+    "description": "<div style=\"color:blue\"> <p> Please review the comprehensive summaries provided related to GOE Developer Hub’s available environments, servers, and authorization tokens.</p><p>Please be aware that using generic credentials will result in a set of generic portfolios provided for reference purposes. The portfolios displayed in this Developer Hub are for illustrative purposes only and must not be used in production environments or to provide actual investment advice. To request customized portfolios - you will need to have a profile set up in the GOE Admin Portal. To do this, please reach out to GOEsupport@frk.com.</p></div>",
+    "type": "library",
+    "keywords": [
+        "GOEAPI",
+        "API",
+        "SDK"
+    ],
+    "homepage": "https://www.apimatic.io",
+    "license": [
+        "MIT"
+    ],
+    "authors": [
+        {
+            "name": "APIMatic Code Generator",
+            "email": "support@apimatic.io",
+            "homepage": "https://www.apimatic.io",
+            "role": "API Tool"
+        }
+    ],
+    "prefer-stable": false,
+    "require": {
+        "php": "^7.2 || ^8.0",
+        "ext-json": "*",
+        "ext-curl": "*",
+        "apimatic/unirest-php": "^4.0.6",
+        "apimatic/core-interfaces": "~0.1.5",
+        "apimatic/core": "~0.3.17"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.5",
+        "phan/phan": "5.4.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "GoeapiLib\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GoeapiLib\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "lint-src": "phpcs --standard=phpcs-ruleset.xml src/",
+        "lint-src-fix": "phpcbf --standard=phpcs-ruleset.xml src/",
+        "analyze": "phan --allow-polyfill-parser -p",
+        "lint": [
+            "@lint-src"
+        ]
+    }
+}
